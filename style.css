@@ -1,0 +1,136 @@
+/* ===============================
+   BACKGROUND
+================================= */
+.stApp {
+    background: #F5F7FB;
+}
+
+/* ===============================
+   MAIN CONTAINER
+================================= */
+.main .block-container {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    margin-top: 20px;
+}
+
+/* ===============================
+   TITLE
+================================= */
+.main-title {
+    text-align: center;
+    font-size: 44px;
+    font-weight: 700;
+    color: #1E3A8A;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748B;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* ===============================
+   HEADINGS
+================================= */
+h2, h3 {
+    color: #1E293B;
+}
+
+/* ===============================
+   METRIC CARDS
+================================= */
+div[data-testid="stMetric"] {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    border-left: 6px solid #2563EB;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Metric Label */
+div[data-testid="stMetricLabel"] {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* Metric Value */
+div[data-testid="stMetricValue"] {
+    color: #1E293B;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* ===============================
+   TEXT AREA
+================================= */
+textarea {
+    border-radius: 12px !important;
+    border: 1px solid #CBD5E1 !important;
+    background: white !important;
+    color: #1E293B !important;
+}
+
+/* ===============================
+   FILE UPLOADER
+================================= */
+section[data-testid="stFileUploader"] {
+    background: white;
+    border: 2px dashed #3B82F6;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* ===============================
+   BUTTON
+================================= */
+.stButton button {
+    width: 100%;
+    background: #2563EB;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.stButton button:hover {
+    background: #1D4ED8;
+    color: white;
+}
+
+/* ===============================
+   TABLES
+================================= */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ===============================
+   SUCCESS / WARNING / ERROR
+================================= */
+.stSuccess {
+    border-radius: 12px;
+}
+
+.stWarning {
+    border-radius: 12px;
+}
+
+.stError {
+    border-radius: 12px;
+}
+
+/* ===============================
+   DIVIDER
+================================= */
+hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}

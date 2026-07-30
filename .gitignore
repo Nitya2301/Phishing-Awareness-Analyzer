@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+
+# Database (Optional)
+*.db
+*.sqlite3
+
+# Reports
+reports/*.pdf
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db

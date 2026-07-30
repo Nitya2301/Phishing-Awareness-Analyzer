@@ -1,0 +1,25 @@
+# Phishing-related keywords
+PHISHING_KEYWORDS = [
+    "urgent",
+    "verify",
+    "password",
+    "login",
+    "click here",
+    "bank",
+    "account suspended",
+    "confirm",
+    "security alert",
+    "limited time",
+    "immediately",
+    "payment",
+    "invoice",
+    "otp",
+    "gift",
+    "winner",
+    "free",
+    "update account",
+    "reset password",
+    "your account",
+    "act now",
+    "expired"
+]
